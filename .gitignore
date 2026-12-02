@@ -1,0 +1,15 @@
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.idea/
+.vscode/
+.env
+.env.*
+
+*.log
+*.iml
+
+consumo_api/
+consumo_api.zip
